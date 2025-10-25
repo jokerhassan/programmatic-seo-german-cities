@@ -1,0 +1,12 @@
+{
+  "name": "programmatic-seo-german-cities",
+  "version": "1.0.0",
+  "description": "Programmatic SEO website for German cities",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}
